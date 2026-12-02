@@ -200,6 +200,30 @@ class Database
         ]);
     }
 }`
+    },
+    {
+      name: 'README.md',
+      path: '/README.md',
+      category: 'docs',
+      content: `# PharmOS Enterprise Pharmacy Operations System
+
+PharmOS Enterprise is a full-stack Pharmacy Operations & Point of Sale (POS) management platform engineered with strict FEFO (First Expired, First Out) batch allocation, clinical prescription dispensing, immutable stock ledger tracking, and multi-role RBAC.
+
+## Key Features
+- FEFO Batch Allocation Engine: Automatically allocates stock from earliest-expiring valid batches and blocks expired inventory.
+- Point of Sale (POS) & Thermal Receipts: Live FEFO batch deduction previews and 80mm thermal receipt printing.
+- Clinical Prescription Dispensing: Pharmacist validation workflow for pending prescriptions and partial/full dispensing.
+- Inventory & Batch Management: Real-time expiry tracking, cycle count adjustments, and immutable stock movement ledger.
+- Purchasing & Goods Receiving: Automatic batch provisioning and stock receiving ledger updates.
+- Multi-Role RBAC & Audit Trail: Granular permissions across Administrator, Pharmacist, Cashier, and Inventory Manager roles.
+
+## Quick Setup
+1. Frontend (Vite + React + TypeScript):
+   npm install && npm run dev
+
+2. MySQL 8.0+ & PHP 8.1+ Backend:
+   mysql -u root -p pharmos_db < database/schema.sql
+   mysql -u root -p pharmos_db < database/seeds.sql`
     }
   ];
 
